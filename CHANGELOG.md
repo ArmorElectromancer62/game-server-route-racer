@@ -30,3 +30,14 @@ A maintenance release.
 - **Show details** has the path race, the lag-spike graph and the technical names.
 - Only the game's traffic takes the new path. Games are picked up from `games.toml`.
 - One portable file for Windows 10 and 11 (x64).
+
+
+## 1.1.0 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route comparison keeps the same server order across runs
+- Ping history survives app restart
+
