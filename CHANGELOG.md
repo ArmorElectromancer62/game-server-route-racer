@@ -32,6 +32,15 @@ A maintenance release.
 - One portable file for Windows 10 and 11 (x64).
 
 
+## 1.2.0 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Server list refreshes without freezing the comparison view
+- Export keeps the chosen region order
+
 ## 1.1.0 — 05 December 2026
 
 A maintenance release.
