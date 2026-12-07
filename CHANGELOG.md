@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 1.2.1 — 7 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route comparison keeps the same server order across runs after a rerun.
+- Ping history survives a network adapter change.
+
 ## 1.1.4 — 3 November 2026
 
 A maintenance release.
