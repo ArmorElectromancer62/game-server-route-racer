@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 1.2.2 — 09 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route comparison keeps server order across reruns
+- Ping history survives app restart
+
 ## 1.2.1 — 7 December 2026
 
 A maintenance release.
