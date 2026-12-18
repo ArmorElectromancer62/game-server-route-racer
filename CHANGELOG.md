@@ -10,6 +10,15 @@ A maintenance release.
 - Route comparison keeps the chosen region
 - Ping history export includes timestamps
 
+## 1.2.5 — 18 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route comparison keeps the chosen region
+- Ping history export includes timestamps
+
 ## 1.2.4 — 13 December 2026
 
 A maintenance release.
