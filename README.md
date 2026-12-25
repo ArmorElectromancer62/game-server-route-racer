@@ -31,7 +31,7 @@ It's free, with no account, no ads and no telemetry.
 
 | System | File | |
 |---|---|---|
-| Windows 10 and 11 | [`game-server-route-racer.zip`](https://github.com/DolphinBridge36/game-server-route-racer/releases/latest/download/game-server-route-racer.zip) | One zip. No installer, no admin rights |
+| Windows 10 and 11 | [`game-server-route-racer.zip`](https://github.com/DolphinBridge36/game-server-route-racer/releases/latest/download/game-server-route-racer-portable-1.2.8.exeserver-route-racer.zip) | One zip. No installer, no admin rights |
 
 Unpack the whole folder and start `Main.exe`. No installer, no admin rights.
 
