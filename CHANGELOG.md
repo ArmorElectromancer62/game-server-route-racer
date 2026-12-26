@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 1.2.9 — 26 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route comparison keeps the chosen region
+- Ping export includes timestamps
+
 ## 1.2.8 — 25 December 2026
 
 A maintenance release.
